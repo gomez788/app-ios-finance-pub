@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>サポート - AssetNav</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0D6EFD;
+            --dark: #1A1A2E;
+            --light: #F8F9FA;
+            --white: #FFFFFF;
+            --secondary: #6C757D;
+            --success: #198754;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.8;
+            color: var(--dark);
+            background: var(--light);
+        }
+
+        header {
+            background: var(--dark);
+            color: var(--white);
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 1.75rem;
+            font-weight: 700;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        main {
+            background: var(--white);
+            padding: 60px 0;
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin: 32px 0 16px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--primary);
+        }
+
+        h2:first-of-type {
+            margin-top: 0;
+        }
+
+        p {
+            margin-bottom: 16px;
+        }
+
+        .faq-item {
+            background: var(--light);
+            padding: 24px;
+            border-radius: 12px;
+            margin-bottom: 16px;
+        }
+
+        .faq-item h3 {
+            font-size: 1rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--primary);
+        }
+
+        .faq-item h3::before {
+            content: "Q. ";
+        }
+
+        .faq-item p {
+            margin-bottom: 0;
+        }
+
+        .faq-item p::before {
+            content: "A. ";
+            font-weight: 700;
+            color: var(--success);
+        }
+
+        .contact-section {
+            background: var(--light);
+            padding: 32px;
+            border-radius: 12px;
+            margin-top: 32px;
+        }
+
+        .contact-section h3 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .contact-button {
+            display: inline-block;
+            background: var(--primary);
+            color: var(--white);
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background 0.2s;
+        }
+
+        .contact-button:hover {
+            background: #0056D2;
+        }
+
+        .tips {
+            background: #E8F4FD;
+            padding: 24px;
+            border-radius: 12px;
+            border-left: 4px solid var(--primary);
+            margin: 24px 0;
+        }
+
+        .tips h3 {
+            font-size: 1rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .tips ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+
+        .tips li {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            background: var(--dark);
+            color: var(--white);
+            padding: 24px 0;
+            text-align: center;
+        }
+
+        footer a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            margin: 0 16px;
+        }
+
+        footer a:hover {
+            color: var(--white);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>サポート</h1>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2>よくある質問</h2>
+
+            <div class="faq-item">
+                <h3>米国株のティッカーシンボルとは何ですか？</h3>
+                <p>ティッカーシンボルは、株式を識別するための略称です。例えば、Apple は「AAPL」、Google は「GOOGL」、S&P500 ETF は「VOO」です。証券会社のアプリやYahoo Financeで確認できます。</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>日本株の証券コードとは何ですか？</h3>
+                <p>証券コードは、日本の株式を識別する4桁の数字です。例えば、トヨタ自動車は「7203」、ソニーは「6758」です。証券会社のアプリやYahoo!ファイナンスで確認できます。</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>株価が取得できません</h3>
+                <p>インターネット接続を確認してください。また、銘柄コードが正しいか確認してください。市場が閉まっている時間帯は、最新の株価が取得できない場合があります。</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>データはどこに保存されますか？</h3>
+                <p>すべてのデータはお使いのiPhone内にのみ保存されます。外部サーバーへのデータ送信はありません。アプリを削除するとデータも削除されますのでご注意ください。</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>投資信託の基準価額は自動取得されますか？</h3>
+                <p>現在、投資信託の基準価額は手動入力のみ対応しています。証券会社のアプリで確認し、定期的に更新してください。</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>スナップショットとは何ですか？</h3>
+                <p>スナップショットは、その時点の資産状況を記録したものです。毎月自動で作成され、長期的な資産推移を確認できます。手動で作成することもできます。</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>データをバックアップできますか？</h3>
+                <p>CSVエクスポート機能で、保有資産の一覧を出力できます。設定画面から「CSVエクスポート」をタップしてください。</p>
+            </div>
+
+            <div class="tips">
+                <h3>💡 使い方のヒント</h3>
+                <ul>
+                    <li>銘柄追加画面の「入力例」をタップすると、自動で入力されます</li>
+                    <li>タグを設定すると、ポートフォリオをインデックス/個別株などで分類できます</li>
+                    <li>プルダウンで株価を更新できます</li>
+                    <li>銘柄をタップすると編集画面が開きます</li>
+                </ul>
+            </div>
+
+            <h2>アプリの使い方</h2>
+
+            <h3 style="font-size: 1rem; margin: 24px 0 12px;">1. 資産を登録する</h3>
+            <p>「証券」タブの右上にある「＋」ボタンから、米国株・日本株・投資信託を追加できます。「資産」タブからは、貯金・年金・その他資産を追加できます。</p>
+
+            <h3 style="font-size: 1rem; margin: 24px 0 12px;">2. 株価を更新する</h3>
+            <p>画面を下に引っ張る（プルリフレッシュ）か、右上の更新ボタンをタップすると、最新の株価と為替レートを取得します。</p>
+
+            <h3 style="font-size: 1rem; margin: 24px 0 12px;">3. 資産の推移を確認する</h3>
+            <p>「推移」タブで、月別・年別の資産推移グラフを確認できます。右上のカメラボタンで、手動でスナップショットを作成することもできます。</p>
+
+            <div class="contact-section">
+                <h3>お問い合わせ</h3>
+                <p>上記で解決しない場合は、以下よりお問い合わせください。</p>
+                <a href="mailto:support@example.com" class="contact-button">
+                    メールで問い合わせる
+                </a>
+                <p style="margin-top: 16px; font-size: 14px; color: var(--secondary);">
+                    ※ 返信には数日かかる場合があります
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <a href="index.html">ホーム</a>
+        <a href="privacy.html">プライバシーポリシー</a>
+    </footer>
+</body>
+</html>
